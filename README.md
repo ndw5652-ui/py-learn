@@ -38,7 +38,7 @@ py-learn/
 ## 进度
 
 - [x] 环境搭建：Python + venv + pip
-- [ ] Python 语法骨架
+- [x] Python 语法骨架
 - [ ] Python 数据处理（json / 正则 / 时间）
 - [ ] HTTP 与抓包
 - [ ] requests 调接口
